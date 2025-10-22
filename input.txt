@@ -1,0 +1,4 @@
+Vienna,Monterrey 8000
+Monterrey,BuenosAires 11000
+BuenosAires,Mumbai 16000
+Mumbai,Vienna 5500
